@@ -37,4 +37,7 @@ portal_upload_*/
 *.xlsx
 *.xls
 *.csv
-
+ocr_data/
+.env
+*.log
+*.bak
